@@ -358,6 +358,7 @@
   .nav-dark.scrolled { background: #0b0b0e; border-bottom-color: rgba(255, 255, 255, 0.1); }
   .nav-link-dark { color: rgba(255, 255, 255, 0.7); transition: color 0.2s; }
   .nav-link-dark:hover { color: var(--teal); }
+  @media (max-width: 1100px) { #navbar .nav-links { gap: 0.85rem; font-size: 14px; } }
   .nav-dark a:focus-visible, .nav-dark button:focus-visible { outline-color: #eff88b; }
   .btn-lime { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: #eff88b; color: #131318; font-weight: 600; border-radius: 9999px; transition: background 0.2s, transform 0.2s; }
   .btn-lime:hover { background: #f5fbb5; }
@@ -1183,7 +1184,9 @@
       <a href="./" class="flex items-center shrink-0" aria-label="Big Splash for churches, home">
         <img src="assets/images/logo-bigsplash-white-lime.svg" alt="Big Splash" class="h-8 md:h-9 w-auto" width="655" height="191">
       </a>
-      <div class="hidden md:flex items-center gap-5 lg:gap-8 text-[15px] whitespace-nowrap">
+      <div class="nav-links hidden md:flex items-center gap-5 lg:gap-8 text-[15px] whitespace-nowrap">
+        <a class="nav-link-dark" href="about/">About</a>
+        <a class="nav-link-dark" href="services/">Services</a>
         <a class="nav-link-dark" href="#how">How it works</a>
         <a class="nav-link-dark" href="#report">Monthly report</a>
         <a class="nav-link-dark" href="#levels">Plans</a>
@@ -1910,6 +1913,8 @@
       <p>&copy; 2026 Big Splash · Georgetown, TX · <a href="mailto:chris@bigsplash.agency" class="underline underline-offset-4 hover:text-secondary">chris@bigsplash.agency</a> · <a href="https://bigsplash.church/privacy/" class="underline underline-offset-4 hover:text-secondary">Privacy</a></p>
     </div>
     <nav aria-label="Guides and pages" class="max-w-6xl mx-auto mt-6 flex flex-wrap justify-center md:justify-start gap-x-6 gap-y-2 text-sm text-stone-400">
+      <a href="about/" class="underline underline-offset-4 hover:text-secondary">About</a>
+      <a href="services/" class="underline underline-offset-4 hover:text-secondary">Services</a>
       <a href="guides/" class="underline underline-offset-4 hover:text-secondary">Guides for pastors</a>
       <a href="christmas/" class="underline underline-offset-4 hover:text-secondary">Christmas Eve campaigns</a>
       <a href="christmas/guide/" class="underline underline-offset-4 hover:text-secondary">Christmas Eve ad guide</a>
