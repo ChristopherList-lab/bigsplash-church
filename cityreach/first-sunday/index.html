@@ -27,6 +27,12 @@ body{margin:0;background:#fff}
 .bsx .cr-formh span{color:var(--red)}
 .cr-formlead{color:#3b3f3a;margin-bottom:18px!important}
 .cr-formwrap iframe{display:block;width:100%;border:0;text-align:left}
+.cr-formwrap.is-sent iframe{display:none!important}
+.cr-formwrap.is-sent>.bsx-label,.cr-formwrap.is-sent>.cr-formh,.cr-formwrap.is-sent>.cr-formlead{display:none}
+.cr-thanks{background:#fff;border-radius:20px;padding:44px 26px 40px;box-shadow:0 18px 40px rgba(35,43,31,.14);outline:0}
+.cr-thanks[hidden]{display:none}
+.cr-thanks-mark{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--red);margin-bottom:16px}
+.bsx .cr-thanks p{color:#3b3f3a;margin:0 auto;max-width:440px}
 .cr-hero1{grid-template-columns:1fr}
 .cr-wide{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 24px 50px rgba(35,43,31,.24)}
 .cr-intro{color:#3b3f3a;margin-bottom:22px!important}
@@ -164,6 +170,7 @@ html:root{--brand-primary:#D02028}
 <p class="cr-formlead">It takes about a minute.</p>
 <iframe src="https://api.leadconnectorhq.com/widget/form/WKcDdI4SBRrHczMaJ8Bj" style="width:100%;height:900px;border:none;border-radius:4px" id="inline-WKcDdI4SBRrHczMaJ8Bj" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="First Sunday Survey" data-height="900" data-layout-iframe-id="inline-WKcDdI4SBRrHczMaJ8Bj" data-form-id="WKcDdI4SBRrHczMaJ8Bj" title="First Sunday Survey"></iframe>
 <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<div class="cr-thanks" hidden tabindex="-1" role="status"><span class="cr-thanks-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h2 class="cr-formh">Thank you!</h2><p>We read every answer. We hope to see you again Sunday.</p></div>
 </div></div></div>
 <div class="ghl"><div class="bsx"><div class="cr-band cr-paper cr-foot">
 <img src="https://files.leadconnectorhq.com/file/6b1b4f240b92155ac5f8f8ad/wordmark-red.png" alt="Christmas at City Reach" width="1000" height="488" loading="lazy">
@@ -173,5 +180,27 @@ html:root{--brand-primary:#D02028}
 <p style="margin-top:6px"><a href="/cityreach/plan-your-visit/">Plan your visit</a> &nbsp;|&nbsp; <a href="/cityreach/privacy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="/cityreach/texting-terms/">Texting Terms</a></p>
 </footer>
 </div></div></div>
+<script>
+(function(){
+  var done=false;
+  window.addEventListener('message',function(e){
+    var d=e.data;
+    if(done||!Array.isArray(d)||d[0]!=='set-sticky-contacts'||String(d[1]).indexOf('embedded_iframe_')!==0)return;
+    var frames=document.querySelectorAll('.cr-formwrap iframe');
+    for(var i=0;i<frames.length;i++){
+      if(frames[i].contentWindow!==e.source)continue;
+      var wrap=frames[i].closest('.cr-formwrap'),note=wrap.querySelector('.cr-thanks');
+      if(!note)return;
+      done=true;
+      wrap.classList.add('is-sent');
+      note.hidden=false;
+      var band=wrap.closest('.cr-formband')||wrap;
+      var y=band.getBoundingClientRect().top+window.pageYOffset;
+      try{window.scrollTo({top:y,left:0,behavior:'instant'});}catch(err){window.scrollTo(0,y);}
+      note.focus({preventScroll:true});
+    }
+  });
+})();
+</script>
 </body>
 </html>
