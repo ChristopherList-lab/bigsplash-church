@@ -28,7 +28,8 @@ body{margin:0;background:#fff}
 .cr-formlead{color:#3b3f3a;margin-bottom:18px!important}
 .cr-formwrap iframe{display:block;width:100%;border:0;text-align:left}
 .cr-formwrap.is-sent iframe{display:none!important}
-.cr-formwrap.is-sent>.bsx-label,.cr-formwrap.is-sent>.cr-formh,.cr-formwrap.is-sent>.cr-formlead{display:none}
+.cr-formwrap.is-sent>.bsx-label,.cr-formwrap.is-sent>.cr-formh,.cr-formwrap.is-sent>.cr-formlead,.cr-formwrap.is-sent>.cr-formnote{display:none}
+.bsx .cr-formnote{font-size:14px;line-height:1.5;color:#6b6f66;max-width:520px;margin:-6px auto 18px}
 .cr-thanks{background:#fff;border-radius:20px;padding:44px 26px 40px;box-shadow:0 18px 40px rgba(35,43,31,.14);outline:0}
 .cr-thanks[hidden]{display:none}
 .cr-thanks-mark{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--red);margin-bottom:16px}
@@ -177,6 +178,7 @@ html:root{--brand-primary:#D02028}
 <p class="bsx-label">Reserve in advance</p>
 <h2 class="cr-formh">Save your <span>seats</span></h2>
 <p class="cr-formlead">It takes about a minute.</p>
+<p class="cr-formnote">Texts are optional. The first box covers informational texts about your visit, like reminders. The second covers promotional texts, like invitations to Christmas and Easter services.</p>
 <iframe src="https://api.leadconnectorhq.com/widget/form/OiWLBKwckidhmBdQt1cc" style="width:100%;height:1700px;border:none;border-radius:4px" id="inline-OiWLBKwckidhmBdQt1cc" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Plan Your Visit" data-height="1700" data-layout-iframe-id="inline-OiWLBKwckidhmBdQt1cc" data-form-id="OiWLBKwckidhmBdQt1cc" title="Plan Your Visit"></iframe>
 <script src="https://link.msgsndr.com/js/form_embed.js"></script>
 <div class="cr-thanks" hidden tabindex="-1" role="status"><span class="cr-thanks-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h2 class="cr-formh">Your seat is saved!</h2><p>We&#x27;ll send a reminder the day before with parking and kids check-in info. See you Sunday.</p></div>
