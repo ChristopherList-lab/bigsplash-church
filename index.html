@@ -184,7 +184,7 @@
           "name": "Do we pay for the ads on top of your fee?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The monthly plan includes $500 a month in Facebook and Instagram ads, and the VIP plan includes $1,000. We never mark it up. Want to reach more families? Add more anytime, and we bill it at cost."
+            "text": "Yes. Ad spend is separate from your plan. Your church pays it at cost, and we never mark it up. You choose the budget, and you can change it anytime."
           }
         },
         {
@@ -514,7 +514,7 @@
   html, body { background-color: #0b0b0e; }
   main.night { background: var(--night); color: rgba(255, 255, 255, 0.74); }
   .night section { position: relative; }
-  #how, #follow-up, #report, #films, #case-study, #audit, #levels, #christmas, #faq { scroll-margin-top: 4.5rem; }
+  #how, #follow-up, #report, #films, #case-study, #audit, #levels, #easter, #faq { scroll-margin-top: 4.5rem; }
   .night .display { color: #ffffff; }
   /* Lime marks one thing per section (a key phrase, the main button, the price), so eyebrows take the teal. */
   .night .eyebrow { display: inline-flex; align-items: center; color: var(--teal); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
@@ -1177,8 +1177,8 @@
   .plan-price { font-size: clamp(3.75rem, 9vw, 5.5rem); font-weight: 800; line-height: 1; letter-spacing: -0.045em; color: #ffffff; }
   .night .price-was { color: #b9b4ae; text-decoration-color: rgba(255, 255, 255, 0.55); }
 
-  /* ---------- Christmas: a warm lobby on a winter night, run as a scene like Problem and Pricing ----------
-     Phones: the lobby sits full width above the copy. From 1024px it fills the right side and fades into the night on the left. */
+  /* ---------- Easter: a sunrise service, run as a scene like Problem and Pricing ----------
+     Phones: the photo sits full width above the copy. From 1024px it fills the right side and fades into the night on the left. */
   .xmas { overflow: hidden; background: radial-gradient(45% 55% at 18% 62%, rgba(214, 150, 70, 0.08), transparent 70%), var(--night); }
   .xmas-scene { position: relative; aspect-ratio: 4 / 3; max-height: 36rem; overflow: hidden; }
   .xmas-scene img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -1856,7 +1856,7 @@
       <div class="pricing-head max-w-2xl reveal">
         <p class="eyebrow mb-5">Plans</p>
         <h2 class="display h2">Two plans, <span class="hl">6 or 12 months</span></h2>
-        <p class="lede mt-6">You pay one monthly fee on a 6 or 12 month commitment. Your Facebook and Instagram ad budget is built in, and we never mark it up.</p>
+        <p class="lede mt-6">You pay one monthly fee on a 6 or 12 month commitment. Ad spend is separate. Your church pays it at cost, and we never mark it up.</p>
       </div>
 
       <div class="mt-12 md:mt-16 grid lg:grid-cols-12 gap-6 items-stretch">
@@ -1868,7 +1868,7 @@
           <p class="mt-1 text-[15px] text-white/75">Not happy in your first 90 days? Cancel with no fees. Your plan renews for the same term unless you give 30 days notice before it ends.</p>
           <ul class="mt-8 grid md:grid-cols-2 gap-x-8 gap-y-3.5 text-white/85">
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A web page where new families plan their visit</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your Facebook and Instagram campaign, with $500 a month in ads included. We run it and aim it at families nearby.</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your Facebook and Instagram campaign. We run it and aim it at families nearby.</li>
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Up to 4 new versions of your invite videos each month</li>
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Follow-up texts to every new family, from a number in your church's name</li>
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A monthly report that lists every new family by name</li>
@@ -1876,7 +1876,7 @@
           </ul>
           <div class="mt-auto pt-9">
             <button type="button" data-open-intake data-intake-service="Church" data-cta="price-monthly" class="btn-primary w-full">Book a call with our team <span class="material-symbols-outlined text-xl" aria-hidden="true">arrow_forward</span></button>
-            <p class="mt-4 text-[15px] text-white/70">Want to reach more families? Add to your ad budget anytime, at cost.</p>
+            <p class="mt-4 text-[15px] text-white/70">Ad spend is separate. You pay it at cost, with no markup.</p>
           </div>
         </div>
 
@@ -1886,7 +1886,6 @@
           <p class="mt-6 text-[15px] text-white/80">On a 6 or 12 month commitment. We go over pricing on a free call.</p>
           <ul class="mt-8 space-y-3.5 text-white/85">
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Everything in the monthly plan</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>$1,000 a month in Facebook and Instagram ads, included</li>
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A six-hour filming day at your church in Texas every quarter</li>
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your pastor inviting families, plus your people's stories</li>
             <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your Sunday experience and kids ministry</li>
@@ -1906,19 +1905,22 @@
     </div>
   </section>
 
-  <!-- ========== CHRISTMAS ========== -->
-  <section id="christmas" class="xmas relative" data-screen-label="09 Christmas">
+  <!-- ========== EASTER ========== -->
+  <section id="easter" class="xmas relative" data-screen-label="09 Easter">
     <div class="xmas-scene" aria-hidden="true">
-      <img src="assets/images/church/scenes/christmas-eve-candles-4x3-800.webp" srcset="assets/images/church/scenes/christmas-eve-candles-4x3-800.webp 800w, assets/images/church/scenes/christmas-eve-candles-4x3-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="1600" height="1200" alt="" loading="lazy" decoding="async">
+      <picture>
+        <source media="(max-width: 1023px)" srcset="assets/images/church/scenes/easter-morning-phone-1000.webp" width="1000" height="750">
+        <img src="assets/images/church/scenes/easter-morning-800.webp" srcset="assets/images/church/scenes/easter-morning-800.webp 800w, assets/images/church/scenes/easter-morning-1600.webp 1600w" sizes="58vw" width="1600" height="1129" alt="" loading="lazy" decoding="async">
+      </picture>
     </div>
     <div class="relative max-w-6xl mx-auto px-5 md:px-8">
       <div class="xmas-copy pt-2 pb-16 md:pb-20 lg:py-16 reveal">
-        <p class="xmas-kicker">Holiday campaigns · Book by November 15 for Christmas</p>
-        <h2 class="display h2-sm mt-5">Start with <span class="hl">Christmas or Easter</span></h2>
-        <p class="mt-5 text-lg text-white/80 leading-relaxed">Not ready for a monthly plan? For one season, we build your plan-your-visit page and run the campaign. New families get texts from your church, and you get a family report when it ends. This Christmas, campaigns include the ad budget: one payment, no contract. The <a href="easter/" class="underline underline-offset-4">Easter church marketing guide</a> covers March 28, 2027.</p>
+        <p class="xmas-kicker">Easter is March 28, 2027 · Start planning in January</p>
+        <h2 class="display h2-sm mt-5">Invite new families <span class="hl">this Easter</span></h2>
+        <p class="mt-5 text-lg text-white/80 leading-relaxed">Not ready for a monthly plan? Start with one season. We build your plan-your-visit page and invite nearby families in the 2 to 3 weeks before Easter. They get texts from your church, and you get a family report when it ends. Phone carriers can take 3 weeks to approve church texting, so January is the time to start.</p>
         <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
-          <button type="button" data-open-intake data-intake-service="Church" data-cta="christmas" class="btn-primary whitespace-nowrap">Book a call with our team</button>
-          <a href="https://bigsplash.church/christmas/?utm_source=church_page" data-cta="christmas-more" class="btn-ghost whitespace-nowrap">See the Christmas campaign</a>
+          <button type="button" data-open-intake data-intake-service="Church" data-cta="easter" class="btn-primary whitespace-nowrap">Book a call with our team</button>
+          <a href="easter/" data-cta="easter-more" class="btn-ghost whitespace-nowrap">See the Easter guide</a>
         </div>
       </div>
     </div>
@@ -1975,7 +1977,7 @@
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">Do we own the videos?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
           <p class="mt-4 text-white/75 leading-relaxed pr-10">Yes. You own the videos, your plan-your-visit page, the follow-up messages and your list of families. Post the videos anywhere you like.</p></details>
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">Do we pay for the ads on top of your fee?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
-          <p class="mt-4 text-white/75 leading-relaxed pr-10">No. The monthly plan includes $500 a month in Facebook and Instagram ads, and the VIP plan includes $1,000. We never mark it up. Want to reach more families? Add more anytime, and we bill it at cost.</p></details>
+          <p class="mt-4 text-white/75 leading-relaxed pr-10">Yes. Ad spend is separate from your plan. Your church pays it at cost, and we never mark it up. You choose the budget, and you can change it anytime.</p></details>
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">Do you edit the videos yourselves? Do you use AI?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
           <p class="mt-4 text-white/75 leading-relaxed pr-10">Chris edits every video himself. If you add a filming day, he films at your church. AI helps with transcripts and rough edits, and Chris watches everything before you see it. You approve anything about your church's beliefs.</p></details>
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">We're not in Texas. Can you work with us?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
@@ -2166,7 +2168,7 @@
       es.forEach((e) => { if (e.isIntersecting && e.intersectionRatio >= 0.1) ownButton.add(e.target); else ownButton.delete(e.target); });
       onScroll();
     }, { threshold: [0, 0.1] });
-    [document.getElementById('case-study'), auditSection, document.querySelector('#levels [data-cta="price-monthly"]'), document.getElementById('christmas'),
+    [document.getElementById('case-study'), auditSection, document.querySelector('#levels [data-cta="price-monthly"]'), document.getElementById('easter'),
       document.querySelector('.founder'), document.querySelector('.final-cta'), document.querySelector('.site-footer')].forEach((el) => { if (el) barIO.observe(el); });
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
