@@ -168,7 +168,7 @@
           "name": "How long do we commit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You pick 6 or 12 months, and 12 months costs less each month. Every plan comes with a 90-day promise: if you're not happy in your first 90 days, cancel by email with no fees. At the end of your term, the plan renews for the same length unless you give us 30 days notice. Give a new campaign a few months before you judge it."
+            "text": "90 days. Nothing renews after that unless you choose to stay. If you want to keep going, you can stay with us for the rest of the year. We go over pricing on a free call."
           }
         },
         {
@@ -200,7 +200,7 @@
           "name": "We're not in Texas. Can you work with us?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We can run your campaign from anywhere. The VIP plan, with its quarterly filming days, is for churches in Texas. Outside Texas, you can still add a filming day: your church pays travel costs plus a $350 travel-day fee."
+            "text": "Yes. We can run your campaign from anywhere. On Essentials, you send the video and we edit it. On Done For You, we travel to film at your church, and travel is billed separately."
           }
         }
       ]
@@ -551,7 +551,7 @@
   /* Glass cards on dark */
   .glass { background: linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.03)); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 1.25rem; -webkit-backdrop-filter: blur(16px) saturate(1.15); backdrop-filter: blur(16px) saturate(1.15); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 30px 60px -34px rgba(0, 0, 0, 0.8); }
   .glass-strong { background: linear-gradient(180deg, rgba(30, 30, 37, 0.92), rgba(19, 19, 24, 0.92)); border-radius: 1.75rem; }
-  /* The one teal-tinted card (the filming add-on), so it reads apart from the lit monthly plan. */
+  /* The one teal-tinted card (Essentials), so it reads apart from the lit Done For You card. */
   .glass-teal { background: linear-gradient(180deg, rgba(21, 39, 41, 0.94), rgba(19, 19, 24, 0.92)); border-color: rgba(88, 191, 192, 0.18); }
 
   /* ---------- Problem: a map of Georgetown with a 10-mile ring, heading on the left, four worries as real objects on a desk ----------
@@ -1157,7 +1157,7 @@
   .night .sc-detail .sc-card { position: relative; border: 0; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 50px 100px -40px rgba(0, 0, 0, 0.95); }
   .night .sc-detail-cap { color: rgba(255, 255, 255, 0.7); font-size: 15px; }
 
-  /* ---------- Pricing: the monthly plan is the lit card ---------- */
+  /* ---------- Pricing: Done For You is the lit card ---------- */
   .pricing-scene { position: absolute; left: 0; right: 0; top: 0; height: 125vw; max-height: 46rem; overflow: hidden; pointer-events: none; }
   .pricing-scene img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
   .pricing-scene::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0b0b0e 0%, rgba(11, 11, 14, 0.5) 18%, rgba(11, 11, 14, 0.72) 48%, rgba(11, 11, 14, 0.92) 78%, #0b0b0e 100%); }
@@ -1169,7 +1169,7 @@
     .pricing-scene::after { background: linear-gradient(180deg, #0b0b0e 0%, rgba(11, 11, 14, 0.4) 20%, rgba(11, 11, 14, 0.3) 50%, rgba(11, 11, 14, 0.92) 82%, #0b0b0e 100%), linear-gradient(90deg, rgba(11, 11, 14, 0.9) 0%, rgba(11, 11, 14, 0.6) 45%, rgba(11, 11, 14, 0.12) 72%); }
     .pricing-head { padding-top: 9rem; }
   }
-  /* The monthly plan stands out by its white edge and badge; lime stays on the heading phrase and the main button. */
+  /* Done For You stands out by its white edge and badge; lime stays on the heading phrase and the main button. */
   .plan-card { border-radius: 1.75rem; background: linear-gradient(180deg, #1c1c22, #131317); color: rgba(255, 255, 255, 0.8);
     box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28), 0 60px 120px -50px rgba(0, 0, 0, 0.95); }
   .plan-badge { position: absolute; top: -0.95rem; left: 1.75rem; background: #ffffff; color: #131318; font-size: 0.875rem; font-weight: 700; padding: 0.3rem 0.85rem; border-radius: 9999px; }
@@ -1654,7 +1654,7 @@
           <div class="j-report-text reveal">
             <p class="eyebrow mb-5">Your monthly family report</p>
             <h2 class="display h2">See every new family <span class="hl">by name</span></h2>
-            <p class="lede mt-6">Once a month, we send your leaders a report with each family your church welcomed. You'll see how far each one has come, from planning a visit to taking a next step. The monthly plan includes it.</p>
+            <p class="lede mt-6">Once a month, we send your leaders a report with each family your church welcomed. You'll see how far each one has come, from planning a visit to taking a next step.</p>
             <ul class="mt-8 space-y-3.5 text-white/80">
               <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Families who planned a visit, and the ones your welcome team greeted</li>
               <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Families who came back</li>
@@ -1844,7 +1844,7 @@
        See church/IMAGE-SLOTS.md for proof-video and testimonial-headshot. -->
 
   <!-- ========== PRICING ==========
-       Scene: a family walking to a lit church at blue hour (AI-made). The monthly plan is the lit card. -->
+       Scene: a family walking to a lit church at blue hour (AI-made). Done For You is the lit card. -->
   <section id="levels" class="pricing relative px-5 md:px-8 pb-24 md:pb-32" data-screen-label="08 Pricing">
     <div class="pricing-scene" aria-hidden="true">
       <picture>
@@ -1855,48 +1855,47 @@
     <div class="relative max-w-6xl mx-auto">
       <div class="pricing-head max-w-2xl reveal">
         <p class="eyebrow mb-5">Plans</p>
-        <h2 class="display h2">Two plans, <span class="hl">6 or 12 months</span></h2>
-        <p class="lede mt-6">You pay one monthly fee on a 6 or 12 month commitment. Ad spend is separate. Your church pays it at cost, and we never mark it up.</p>
+        <h2 class="display h2">Two ways to start your <span class="hl">first 90 days</span></h2>
+        <p class="lede mt-6">Pick how much you want us to do. Start any month, and nothing renews after 90 days unless you choose to stay.</p>
       </div>
 
       <div class="mt-12 md:mt-16 grid lg:grid-cols-12 gap-6 items-stretch">
         <div class="plan-card on-dark relative p-7 md:p-10 flex flex-col lg:col-span-7 reveal">
-          <span class="plan-badge">Founding rate for our first 5 churches</span>
-          <p class="text-sm font-bold label-quiet uppercase tracking-[0.12em]">Campaign and follow-up</p>
-          <h3 class="mt-2 text-2xl md:text-[1.75rem] font-bold tracking-tight text-white">The monthly plan</h3>
-          <p class="mt-6 text-[15px] text-white/80">On a 6 or 12 month commitment. We go over pricing on a free call, and our first 5 churches get a founding rate.</p>
-          <p class="mt-1 text-[15px] text-white/75">Not happy in your first 90 days? Cancel with no fees. Your plan renews for the same term unless you give 30 days notice before it ends.</p>
+          <span class="plan-badge">We film and edit for you</span>
+          <p class="text-sm font-bold label-quiet uppercase tracking-[0.12em]">90-Day Guest Plan</p>
+          <h3 class="mt-2 text-2xl md:text-[1.75rem] font-bold tracking-tight text-white">Done For You</h3>
+          <p class="mt-6 text-[15px] text-white/80">We come film at your church, so your invitation shows your people.</p>
           <ul class="mt-8 grid md:grid-cols-2 gap-x-8 gap-y-3.5 text-white/85">
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A web page where new families plan their visit</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your Facebook and Instagram campaign. We run it and aim it at families nearby.</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Up to 4 new versions of your invite videos each month</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Follow-up texts to every new family, from a number in your church's name</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A monthly report that lists every new family by name</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A short call each month to plan the month ahead</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A first-time family visit. We film what a new family sees, and you keep the video and a report.</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>We film and edit your invitation videos</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your invitation campaign on Facebook and Instagram</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A page on your website where families sign up to visit</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Texts to every guest after service, with their replies sent to you</li>
           </ul>
           <div class="mt-auto pt-9">
-            <button type="button" data-open-intake data-intake-service="Church" data-cta="price-monthly" class="btn-primary w-full">Book a call with our team <span class="material-symbols-outlined text-xl" aria-hidden="true">arrow_forward</span></button>
-            <p class="mt-4 text-[15px] text-white/70">Ad spend is separate. You pay it at cost, with no markup.</p>
+            <button type="button" data-open-intake data-intake-service="Church" data-cta="price-done-for-you" class="btn-primary w-full">Book a call with our team <span class="material-symbols-outlined text-xl" aria-hidden="true">arrow_forward</span></button>
+            <p class="mt-4 text-[15px] text-white/70">Travel for filming is billed separately.</p>
           </div>
         </div>
 
         <div class="glass glass-strong glass-teal p-7 md:p-10 flex flex-col lg:col-span-5 reveal">
-          <p class="text-sm font-bold label-quiet uppercase tracking-[0.12em]">For Texas churches: campaign, follow-up and filming</p>
-          <h3 class="mt-2 text-2xl md:text-[1.75rem] font-bold tracking-tight text-white">The VIP plan</h3>
-          <p class="mt-6 text-[15px] text-white/80">On a 6 or 12 month commitment. We go over pricing on a free call.</p>
+          <p class="text-sm font-bold label-quiet uppercase tracking-[0.12em]">90-Day Guest Plan</p>
+          <h3 class="mt-2 text-2xl md:text-[1.75rem] font-bold tracking-tight text-white">Essentials</h3>
+          <p class="mt-6 text-[15px] text-white/80">You film, we edit. Send us phone clips or video you already have.</p>
           <ul class="mt-8 space-y-3.5 text-white/85">
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Everything in the monthly plan</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A six-hour filming day at your church in Texas every quarter</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your pastor inviting families, plus your people's stories</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your Sunday experience and kids ministry</li>
-            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Filming days planned around your services, Easter and Christmas</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>We edit the video you send</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Your invitation campaign on Facebook and Instagram</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>A page on your website where families sign up to visit</li>
+            <li class="flex gap-3"><span class="material-symbols-outlined tick" aria-hidden="true">check</span>Texts to every guest after service, with their replies sent to you</li>
           </ul>
           <div class="mt-auto pt-8">
-            <button type="button" data-open-intake data-intake-service="Church" data-cta="price-vip" class="btn-ghost w-full">Book a call with our team</button>
-            <p class="mt-4 text-[15px] text-white/70">For churches in Texas, since we film on-site. Outside Texas, the monthly plan works anywhere.</p>
+            <button type="button" data-open-intake data-intake-service="Church" data-cta="price-essentials" class="btn-ghost w-full">Book a call with our team</button>
+            <p class="mt-4 text-[15px] text-white/70">Works for churches anywhere.</p>
           </div>
         </div>
       </div>
+
+      <p class="mt-8 text-white/80 leading-relaxed max-w-3xl reveal">We go over pricing on a free call. Ad spend is separate. Your church pays it at cost, and we never mark it up. After your first 90 days, you can stay with us for the rest of the year.</p>
 
       <div class="mt-10 grid sm:grid-cols-2 gap-5 text-white/75 reveal">
         <p class="flex gap-3"><span class="material-symbols-outlined icon-teal shrink-0" aria-hidden="true">verified</span>Everything we build for your church stays yours.</p>
@@ -1917,7 +1916,7 @@
       <div class="xmas-copy pt-2 pb-16 md:pb-20 lg:py-16 reveal">
         <p class="xmas-kicker">Easter is March 28, 2027 · Start planning in January</p>
         <h2 class="display h2-sm mt-5">Invite new families <span class="hl">this Easter</span></h2>
-        <p class="mt-5 text-lg text-white/80 leading-relaxed">Not ready for a monthly plan? Start with one season. We build your plan-your-visit page and invite nearby families in the 2 to 3 weeks before Easter. They get texts from your church, and you get a family report when it ends. Phone carriers can take 3 weeks to approve church texting, so January is the time to start.</p>
+        <p class="mt-5 text-lg text-white/80 leading-relaxed">Not ready for 90 days? Start with one season. We build your plan-your-visit page and invite nearby families in the 2 to 3 weeks before Easter. They get texts from your church, and you get a family report when it ends. Phone carriers can take 3 weeks to approve church texting, so January is the time to start.</p>
         <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
           <button type="button" data-open-intake data-intake-service="Church" data-cta="easter" class="btn-primary whitespace-nowrap">Book a call with our team</button>
           <a href="easter/" data-cta="easter-more" class="btn-ghost whitespace-nowrap">See the Easter guide</a>
@@ -1973,7 +1972,7 @@
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">Can you promise how many families will come?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
           <p class="mt-4 text-white/75 leading-relaxed pr-10">No. The number depends on your town and your campaign budget. We count the families your welcome team checks off on Sunday. Each month, your family report shows the real number. Then your leaders can decide if it's working.</p></details>
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">How long do we commit?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
-          <p class="mt-4 text-white/75 leading-relaxed pr-10">You pick 6 or 12 months, and 12 months costs less each month. Every plan comes with a 90-day promise: if you're not happy in your first 90 days, cancel by email with no fees. At the end of your term, the plan renews for the same length unless you give us 30 days notice. Give a new campaign a few months before you judge it.</p></details>
+          <p class="mt-4 text-white/75 leading-relaxed pr-10">90 days. Nothing renews after that unless you choose to stay. If you want to keep going, you can stay with us for the rest of the year. We go over pricing on a free call.</p></details>
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">Do we own the videos?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
           <p class="mt-4 text-white/75 leading-relaxed pr-10">Yes. You own the videos, your plan-your-visit page, the follow-up messages and your list of families. Post the videos anywhere you like.</p></details>
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">Do we pay for the ads on top of your fee?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
@@ -1981,7 +1980,7 @@
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">Do you edit the videos yourselves? Do you use AI?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
           <p class="mt-4 text-white/75 leading-relaxed pr-10">Chris edits every video himself. If you add a filming day, he films at your church. AI helps with transcripts and rough edits, and Chris watches everything before you see it. You approve anything about your church's beliefs.</p></details>
         <details class="group py-6"><summary class="flex justify-between items-center gap-6 cursor-pointer list-none"><span class="text-lg md:text-xl font-semibold text-white">We're not in Texas. Can you work with us?</span><span class="faq-plus material-symbols-outlined transition-transform duration-300 group-open:rotate-45 shrink-0" aria-hidden="true">add</span></summary>
-          <p class="mt-4 text-white/75 leading-relaxed pr-10">Yes. We can run your campaign from anywhere. The VIP plan, with its quarterly filming days, is for churches in Texas. Outside Texas, you can still add a filming day: your church pays travel costs plus a $350 travel-day fee.</p></details>
+          <p class="mt-4 text-white/75 leading-relaxed pr-10">Yes. We can run your campaign from anywhere. On Essentials, you send the video and we edit it. On Done For You, we travel to film at your church, and travel is billed separately.</p></details>
       </div>
     </div>
   </section>
@@ -2168,7 +2167,7 @@
       es.forEach((e) => { if (e.isIntersecting && e.intersectionRatio >= 0.1) ownButton.add(e.target); else ownButton.delete(e.target); });
       onScroll();
     }, { threshold: [0, 0.1] });
-    [document.getElementById('case-study'), auditSection, document.querySelector('#levels [data-cta="price-monthly"]'), document.getElementById('easter'),
+    [document.getElementById('case-study'), auditSection, document.querySelector('#levels [data-cta="price-done-for-you"]'), document.getElementById('easter'),
       document.querySelector('.founder'), document.querySelector('.final-cta'), document.querySelector('.site-footer')].forEach((el) => { if (el) barIO.observe(el); });
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
